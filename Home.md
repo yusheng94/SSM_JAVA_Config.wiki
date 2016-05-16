@@ -1,6 +1,6 @@
 Welcome to the SSM_JAVA_Config wiki!
 
-1、==容器启动时会自动扫描ServletContainerInitializer==
+1、容器启动时会自动扫描ServletContainerInitializer
 
 2、ServletContainerInitializer负责加载相关配置，调用自身的onStartup()方法
 	其参数Set<Class<?>> c，可通过在实现类上声明注解javax.servlet.annotation.HandlesTypes(xxx.class)，注解自动注入
@@ -8,12 +8,12 @@ Welcome to the SSM_JAVA_Config wiki!
 
 3、SpringServletContainerInitializer就是ServletContainerInitializer的实现类，
 
-	@HandlesTypes(WebApplicationInitializer.class)  
-	public class SpringServletContainerInitializer implements ServletContainerInitializer {  
-		@Override  
-		public void onStartup(Set<Class<?>> webAppInitializerClasses, ServletContext servletContext)  
-		{}
-	}
+	`@HandlesTypes(WebApplicationInitializer.class)  `
+	`public class SpringServletContainerInitializer implements ServletContainerInitializer {  `
+		`@Override  `
+		`public void onStartup(Set<Class<?>> webAppInitializerClasses, ServletContext servletContext)  `
+		`{}`
+	`}`
 
 从该实现类看出要传入WebApplicationInitializer参数，凡是实现了这个接口的都会被扫描到，加载为配置文件
 
