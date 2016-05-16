@@ -18,7 +18,7 @@ Welcome to the SSM_JAVA_Config wiki!
 从该实现类看出要传入WebApplicationInitializer参数，凡是实现了这个接口的都会被扫描到，加载为配置文件
 
 4、web.xml
-public class CommonInitializer implements WebApplicationInitializer
+       public class CommonInitializer implements WebApplicationInitializer
 
 5、spring-servlet.xml
 	public class WebInitializer extends
