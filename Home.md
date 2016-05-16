@@ -23,6 +23,7 @@ Welcome to the SSM_JAVA_Config wiki!
 	public class WebInitializer extends
 		AbstractAnnotationConfigDispatcherServletInitializer
 	往上追溯查看源码，如下：
+
 	1）	public abstract class AbstractAnnotationConfigDispatcherServletInitializer
 		extends AbstractDispatcherServletInitializer {}
 
