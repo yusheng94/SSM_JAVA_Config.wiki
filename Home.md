@@ -7,6 +7,7 @@ Welcome to the SSM_JAVA_Config wiki!
 	@HandlesTypes会自动扫描项目中所有的xxx.class的实现类，并将其全部注入Set
 
 3、SpringServletContainerInitializer就是ServletContainerInitializer的实现类，
+
 	@HandlesTypes(WebApplicationInitializer.class)  
 	public class SpringServletContainerInitializer implements ServletContainerInitializer {  
 		@Override  
@@ -14,7 +15,7 @@ Welcome to the SSM_JAVA_Config wiki!
 		{}
 	}
 
-	从该实现类看出要传入WebApplicationInitializer参数，凡是实现了这个接口的都会被扫描到，加载为配置文件
+从该实现类看出要传入WebApplicationInitializer参数，凡是实现了这个接口的都会被扫描到，加载为配置文件
 
 4、web.xml
    public class CommonInitializer implements WebApplicationInitializer
