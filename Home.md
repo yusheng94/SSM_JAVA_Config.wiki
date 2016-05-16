@@ -1,6 +1,6 @@
 Welcome to the SSM_JAVA_Config wiki!
 
-1、容器启动时会自动扫描ServletContainerInitializer
+1、==容器启动时会自动扫描ServletContainerInitializer==
 
 2、ServletContainerInitializer负责加载相关配置，调用自身的onStartup()方法
 	其参数Set<Class<?>> c，可通过在实现类上声明注解javax.servlet.annotation.HandlesTypes(xxx.class)，注解自动注入
