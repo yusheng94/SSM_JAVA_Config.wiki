@@ -41,4 +41,5 @@ Welcome to the SSM_JAVA_Config wiki!
 	可以看出也实现了WebApplicationInitializer接口，并初始化了spring监听器ContextLoaderListener
 							也初始化了springmvc的DispatcherServlet
 
-	网上追溯源代码，查看继承下来的几个方法在源码中的位置，可以看出怎么实现的
+	
+网上追溯源代码，查看继承下来的几个方法在源码中的位置，可以看出怎么实现的
