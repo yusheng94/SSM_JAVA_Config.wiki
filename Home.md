@@ -23,7 +23,9 @@ Welcome to the SSM_JAVA_Config wiki!
     public class CommonInitializer implements WebApplicationInitializer
 
 5、spring-servlet.xml
-	>public class WebInitializer extends
+
+
+    public class WebInitializer extends
 		AbstractAnnotationConfigDispatcherServletInitializer
 	往上追溯查看源码，如下：
 
